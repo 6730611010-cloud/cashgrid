@@ -5,7 +5,7 @@
         <q-btn flat dense round icon="menu" @click="leftDrawerOpen = !leftDrawerOpen" />
         <q-toolbar-title class="text-weight-bold">
           <q-icon name="account_balance_wallet" class="q-mr-sm" />
-          MONEYFLOW
+          CASHGRID
         </q-toolbar-title>
         <q-chip color="white" text-color="primary" icon="person" class="q-mr-sm">
           {{ authStore.user?.username }} ({{ authStore.role }})
