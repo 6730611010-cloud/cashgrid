@@ -4,7 +4,7 @@
       <q-card-section class="text-center q-pb-sm">
         <q-icon name="account_balance_wallet" size="56px" color="primary" class="q-mb-xs" />
         <div class="text-h4 text-weight-bolder text-primary" style="letter-spacing: 1px;">
-          MONEYFLOW
+          CASHGRID
         </div>
         <div class="text-body2 text-grey-7 q-mt-xs">
           กรุณากรอกชื่อผู้ใช้และรหัสผ่านเพื่อเข้าใช้งานระบบ
